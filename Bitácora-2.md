@@ -1,4 +1,4 @@
-En la clase de esta semana nos toco a mi y a mi grupo realizar la presentación de la noticia semanal, por lo tanto, tuvimos que indagar respecto a una noticia relacionada a inteligencia artificial y a su vez realizar un documento donde iría la presentación.
+En la clase de esta semana nos toco a mi grupo y a mi realizar la presentación de la noticia semanal, por lo tanto, tuvimos que indagar respecto a una noticia relacionada a inteligencia artificial y a su vez realizar un documento donde iría la presentación. Nuestra noticia trató sobre las IAs médicas y la equidad en estas mismas.
 
 Ya respecto a la clase, lo que se hizo fue mostrarnos comandos y otras explicaciones para familiarizarnos con ubuntu y linux, de esta forma luego de estar programando lo de esta clase junto a mi grupo logramos hacer que nuestro duckiebot comenzara a andar. 
 
