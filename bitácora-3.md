@@ -19,4 +19,4 @@ el x esta multiplicado por 10 para hacer que el giro no sea muy brusco, por otro
 
 Fue bastante útil lo visto en clases para poder comprender el como configurar y utilizar un tópico y un nodo, así como también el como suscribirse y publicar.
 
-Aprendí bastante respecto a la función y utilidad de un nodo y un tópico, así como también pude observar un poco más de código de ROS para configurar estos mismos, además de las publicación y suscripciones.
+Aprendí bastante respecto a la función y utilidad de un nodo y un tópico, así como también pude observar un poco más de código de ROS para configurar estos mismos, además de las publicaciones y suscripciones.
