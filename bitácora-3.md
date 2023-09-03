@@ -3,6 +3,7 @@ Esta semana lo que se tuvo que hacer fue comenzar a realizar el código para que
 Durante la clase se nos enseñó un poco de más sobre tópicos y nodos, el como hacer que un nodo realice una publicación y que se suscriba a un tópico, en este caso, se formulaba un nodo que debía de suscribirse en el joystick para poder visualizar los botones que se apretaban, y a su vez, que fuera publicando en las ruedas para que de esta forma comenzara a moverse el duckiebot.
 
 En esta actividad lo que más nos complico fue encontrar bien quien era el tópico que debía recibir correctamente el mensaje del nodo, pero luego de encontrarlo solo nos quedo configurar el control. Para hacer que nuestro duckiebot se moviera tuvimos que pensar el como queríamos que lo hiciera, es decir, con que botones o de que forma se movería respecto al control. Lo que pensamos fue en hacerlo parecido a los controles para mover los autos en el juego gta. Luego, para pasar este tipo de movimiento al control lo que hicimos fue leer la publicación del nodo perteneciente al control, de esta forma, identificamos que botón era cada uno, en el código colocamos en el x el análogo del joystick y el z, z1 como el RT y LT respectivamente, quedando algo como:
+
         x = msg.axes[0]
         z = (1 - msg.axes[5])/2 #boton RT
         z2 = (1 - msg.axes[2])/2 #boton LT
