@@ -1,6 +1,9 @@
-Esta semana se nos presentaron los siguientes desafíos: 
+Esta semana se nos presentaron los siguientes desafíos:
+ 
 1- Estimar la distancia del robot al objeto detectado
+
 2- Mejorar el detector para otro (2+) tipo de objetos (o colores)
+
 3- Calibrar la cámara del robot
 
 Al respecto logramos realizar solo los primeros dos. Para primero lograr estimar la distancia del objeto lo que hicimos fue, dentro del mismo template utilizado la semana pasada, generar un tópico que fuera informando la distancia a la que se encontraba este mismo, ¿por que utilizamos este mismo código? pues nuestro objetivo es saber la distancia desde un pato al robot, y por lo observado en las capacitaciones debemos de saber la altura virtual de este pato, a su vez, nuestro robot en este código es capaz de reconocer la altura del pato a través de la imagen, por lo tanto, podemos reutilizar este código para poder hacer uso del reconocimiento de la altura del objeto.
