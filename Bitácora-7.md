@@ -1,3 +1,1 @@
-Esta semana no avanzamos en el duckiebot, sin embargo, tuvimos una clase completa donde se nos introducía un poco al machine learning. Esta clase fue muy útil, pues a aquellos que no conocemos muy bien lo relacionado al machine learning, nos permitió tener una mejor visión de lo que trata, asi como también la utilidad que puede generar en la vida de las personas y en el avance de la tecnología. 
-
-Posterior a todo esto se nos presentaron ya los proyectos a los que pueden optar los grupos, al respecto, ya escogimos y estamos muy ilusionados al respecto.
+Esta semana nos centramos en terminar el desafío de la semana anterior que no pudimos finalizar. Lo que no nos dejo finalizar nuestro desafío anterior es que nuestro duckiebot no recibia realmente el cálculo de la distancia para frenar, lo que tuvimos que hacer para arreglarlo es simplemente agregar "data." antes del dato de la distancia, de esta forma si se podia extraer el número de la distancia.
