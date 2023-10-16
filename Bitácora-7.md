@@ -24,3 +24,9 @@ En dets se detecta al pato, para luego pasar a un for que dice por cada pato det
 				cv2.rectangle(image, (x,y), (x+w,y+h), (0,0,255), 2)
 
 
+
+Los conceptos vistos en clases fueron muy útiles, pues nos permitió tener una introducción a lo que es el machine learning y sus funciones.
+
+Lo mas complejo del desafío fue identificar a quien se suscribía y publicaba, siento que nos falta comprender mejor todo lo relacionado a esto, pero pudimos identificarlo igualmente.
+
+En conclusión, gracias al desafío y lo visto en clases pudimos comprender un poco de machine learning y el procesamiento de imágenes por cascada.
