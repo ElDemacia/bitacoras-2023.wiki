@@ -1,1 +1,3 @@
-Esta semana nos centramos en terminar el desafío de la semana anterior que no pudimos finalizar. Lo que no nos dejo finalizar nuestro desafío anterior es que nuestro duckiebot no recibia realmente el cálculo de la distancia para frenar, lo que tuvimos que hacer para arreglarlo es simplemente agregar "data." antes del dato de la distancia, de esta forma si se podia extraer el número de la distancia.
+Esta semana nos centramos en terminar el desafío de la semana anterior que no pudimos finalizar. Lo que no nos dejo finalizar nuestro desafío anterior es que nuestro duckiebot no recibía realmente el cálculo de la distancia para frenar, lo que tuvimos que hacer para arreglarlo es simplemente agregar "data." antes del dato de la distancia, de esta forma si se podía extraer el número de la distancia. 
+
+Ya en el desafío de esta semana, el cual consistía en realizar el detector de patos por medio de machine learning
